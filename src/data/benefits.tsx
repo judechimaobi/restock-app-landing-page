@@ -1,25 +1,16 @@
-import { FiBarChart2, FiBriefcase, FiLock, FiPieChart, FiShield, FiTarget, FiTrendingUp, FiUser } from "react-icons/fi";
 import {
-  FiZap,
-  FiRefreshCw,
-  FiPlusCircle,
   FiClock,
   FiCalendar,
   FiMapPin,
-  FiGift,
-  FiPercent,
-  FiAward,
   FiBox,
-  FiSettings,
   FiPackage,
   FiCreditCard,
   FiFileText,
-  FiZapOff,
   FiDollarSign,
-  FiSliders,
   FiCheckSquare,
   FiUserCheck,
   FiAlertCircle,
+  FiPieChart
 } from "react-icons/fi";
 
 import { IBenefit } from "@/types"

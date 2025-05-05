@@ -1,5 +1,5 @@
-import { BsBarChartFill, BsFillStarFill } from "react-icons/bs";
-import { PiGlobeFill } from "react-icons/pi";
+// import { BsBarChartFill, BsFillStarFill } from "react-icons/bs";
+// import { PiGlobeFill } from "react-icons/pi";
 import {
   FiShoppingCart,
   FiThumbsUp,
