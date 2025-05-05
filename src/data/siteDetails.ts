@@ -1,9 +1,9 @@
 export const siteDetails = {
-    siteName: 'Finwise',
-    siteUrl: 'https://finwise-omega.vercel.app/',
+    siteName: 'Restock',
+    siteUrl: 'https://restock.kulvix.com/',
     metadata: {
-        title: 'Finwise - Next.js and Tailwind CSS Landing Page Template',
-        description: 'Finwise empowers businesses with cutting-edge technology solutions to drive success and efficiency.',
+        title: 'Restock - Fast, Easy & Reliable',
+        description: 'Restock helps you save time, cut stress, and stay stocked—without lifting a finger.',
     },
     language: 'en-us',
     locale: 'en-US',

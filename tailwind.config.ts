@@ -18,6 +18,10 @@ const config: Config = {
         "foreground-accent": "var(--foreground-accent)",
         "hero-background": "var(--hero-background)",
       },
+      fontFamily: {
+        sans: ['Nexa', 'sans-serif'], // override default sans
+        nexa: ['Nexa', 'sans-serif'], // optional custom class
+      },
     },
   },
   plugins: [],

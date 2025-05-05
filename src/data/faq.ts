@@ -3,23 +3,27 @@ import { siteDetails } from "./siteDetails";
 
 export const faqs: IFAQ[] = [
     {
-        question: `Is ${siteDetails.siteName} secure?`,
-        answer: 'Absolutely. We use bank-level encryption to protect your data and never store your login information. Plus, our biometric authentication adds an extra layer of security.',
+        question: `How does ${siteDetails.siteName} ensure fast delivery?`,
+        answer: 'We partner with trusted local logistics providers to offer same-day delivery on most items. You can also schedule deliveries for when it’s most convenient — right from the checkout screen.',
     },
     {
-        question: `Can I use ${siteDetails.siteName} on multiple devices?`,
-        answer: 'Absolutely! Your Finwise account syncs seamlessly across all your devices - smartphone, tablet, and computer.',
+        question: `What are Loyalty NFT Points and how do I use them?`,
+        answer: 'Every purchase you make earns you blockchain-secured NFT points. These points can be redeemed for discounts, exclusive bundles, or special perks as you level up in our loyalty program.',
     },
     {
-        question: 'Can I connect all my bank accounts?',
-        answer: `Yes! ${siteDetails.siteName} supports connections with over 10,000 financial institutions worldwide. Simply log in through our secure portal to link your accounts.`
+        question: 'Can I track my order in real time?',
+        answer: `Yes! After checkout, you’ll get a live tracking link and updates on your order status. You’ll know exactly when to expect your delivery — down to the minute.`
     },
     {
-        question: 'Do I need any financial expertise to use the investing features?',
-        answer: 'Not at all! Our expert-curated portfolios and educational resources make investing accessible to everyone, regardless of experience level.',
+        question: 'Is my payment information secure?',
+        answer: 'Absolutely. We use industry-standard encryption and partner with certified payment gateways to ensure your data is safe. You can also use our in-app wallet for faster, safer checkout.',
+    },
+    {
+        question: 'How long does the delivery take?',
+        answer: 'We offer same-day delivery for orders placed before the daily cut-off time, typically within 12-48 hours depending on your location. You can also schedule a delivery slot that works best for you during checkout. Real-time tracking keeps you updated every step of the way.'
     },
     {
         question: 'What if I need help using the app?',
-        answer: 'Our dedicated support team is available 24/7 via chat or email. Plus, we offer extensive in-app tutorials and a comprehensive knowledge base to help you make the most of Finwise.'
+        answer: `Our dedicated support team is available 24/7 via chat, call or email. We've got your back!`
     }
 ];

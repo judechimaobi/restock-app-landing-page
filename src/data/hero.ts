@@ -1,5 +1,5 @@
 export const heroDetails = {
-    heading: 'Smart, Secure, Simple Financial Management',
-    subheading: 'From effortless budgeting to real-time investment insights, Finwise puts you in control of your money like never before',
+    heading: 'Grocery Shopping Made Effortless',
+    subheading: 'Browse, tap, and relax. Restock takes care of the rest—on time, every time.',
     centerImageSrc: '/images/hero-mockup.webp',
 }
