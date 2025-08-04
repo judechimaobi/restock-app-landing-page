@@ -9,9 +9,8 @@ const InstallNowButton = ({ dark }: { dark?: boolean }) => {
 
   const handleInstallClick = () => {
     if (typeof window !== 'undefined' && window.gtag) {
-      window.gtag('event', 'click', {
+      window.gtag('event', 'app_install', {
         event_category: 'button',
-        event_label: 'Install App',
       });
     }
     setDownloadClicked(true);
