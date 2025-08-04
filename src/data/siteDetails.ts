@@ -4,7 +4,7 @@ export const siteDetails = {
     metadata: {
         title: 'Restock - Fast, Easy & Reliable',
         slogan: 'Fast, Easy & Reliable',
-        description: 'Restock helps you save time, cut stress, and stay stocked—without lifting a finger.',
+        description: 'With Restock, say goodbye to market stress. Shop groceries online and get fast doorstep delivery. Save time, cut stress, and stay stocked effortlessly.',
     },
     language: 'en-us',
     locale: 'en-US',

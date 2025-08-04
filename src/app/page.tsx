@@ -15,20 +15,20 @@ const HomePage: React.FC = () => {
     <>
       <Head>
         <title>Restock App</title>
-        <meta name="description" content="With Restock, say goodbye to market stress. Shop all your groceries online and have them delivered fast to your doorstep." />
+        <meta name="description" content="With Restock, say goodbye to market stress. Shop groceries online and get fast doorstep delivery. Save time, cut stress, and stay stocked effortlessly." />
 
         {/* Open Graph (for Facebook, LinkedIn, etc.) */}
-        <meta property="og:title" content="Restock App" />
-        <meta property="og:description" content="With Restock, say goodbye to market stress. Shop all your groceries online and have them delivered fast to your doorstep." />
+        {/* <meta property="og:title" content="Restock App" />
+        <meta property="og:description" content="With Restock, say goodbye to market stress. Shop groceries online and get fast doorstep delivery. Save time, cut stress, and stay stocked effortlessly." />
         <meta property="og:image" content="https://6llmf9wdbzq7ebao.public.blob.vercel-storage.com/Social-card-bannerArtboard-1.png" />
         <meta property="og:url" content="https://restock.kulvix.com" />
-        <meta property="og:type" content="website" />
+        <meta property="og:type" content="website" /> */}
 
         {/* Twitter Card */}
-        <meta name="twitter:card" content="summary_large_image" />
+        {/* <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Restock App" />
-        <meta name="twitter:description" content="With Restock, say goodbye to market stress. Shop all your groceries online and have them delivered fast to your doorstep." />
-        <meta name="twitter:image" content="https://6llmf9wdbzq7ebao.public.blob.vercel-storage.com/Social-card-bannerArtboard-1.png" />
+        <meta name="twitter:description" content="With Restock, say goodbye to market stress. Shop groceries online and get fast doorstep delivery. Save time, cut stress, and stay stocked effortlessly." />
+        <meta name="twitter:image" content="https://6llmf9wdbzq7ebao.public.blob.vercel-storage.com/Social-card-bannerArtboard-1.png" /> */}
 
         <meta name="theme-color" content="#3BAF4F" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
