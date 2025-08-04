@@ -48,7 +48,7 @@ const Footer: React.FC = () => {
 
                     {footerDetails.email && <a href={`mailto:${footerDetails.email}`}  className="block text-foreground-accent hover:text-foreground">Email: {footerDetails.email}</a>}
 
-                    {footerDetails.telephone && <a href={`tel:${footerDetails.telephone}`} className="block text-foreground-accent hover:text-foreground">Phone: {footerDetails.telephone}</a>}
+                    {/* {footerDetails.telephone && <a href={`tel:${footerDetails.telephone}`} className="block text-foreground-accent hover:text-foreground">Phone: {footerDetails.telephone}</a>} */}
 
                     {footerDetails.socials && (
                         <div className="mt-5 flex items-center gap-5 flex-wrap">
@@ -59,6 +59,8 @@ const Footer: React.FC = () => {
                                             href={footerDetails.socials[platformName]}
                                             key={platformName}
                                             aria-label={platformName}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
                                         >
                                             {getPlatformIconByName(platformName)}
                                         </Link>

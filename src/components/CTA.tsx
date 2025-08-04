@@ -2,6 +2,7 @@ import { ctaDetails } from "@/data/cta"
 
 import AppStoreButton from "./AppStoreButton"
 import PlayStoreButton from "./PlayStoreButton"
+import InstallNowButton from "./InstallNowButton"
 
 const CTA: React.FC = () => {
     return (
@@ -21,8 +22,9 @@ const CTA: React.FC = () => {
                         <h2 className="text-2xl sm:text-3xl md:text-5xl md:leading-tight font-semibold mb-4 max-w-2xl">{ctaDetails.heading}</h2>
                         <p className="mx-auto max-w-xl md:px-5">{ctaDetails.subheading}</p>
                         <div className="mt-4 flex flex-col sm:flex-row items-center sm:gap-4">
-                        <AppStoreButton />
-                        <PlayStoreButton />
+                        {/* <AppStoreButton /> */}
+                        {/* <PlayStoreButton /> */}
+                        <InstallNowButton />
                         </div>
                     </div>
                 </div>
