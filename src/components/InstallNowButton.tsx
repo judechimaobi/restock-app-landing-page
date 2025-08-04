@@ -14,14 +14,7 @@ const InstallNowButton = ({ dark }: { dark?: boolean }) => {
         event_label: 'Install App',
       });
     }
-
     setDownloadClicked(true);
-
-    // Optional: trigger download directly
-    // const link = document.createElement('a');
-    // link.href = ctaDetails.googlePlayUrl;
-    // link.target = '_blank';
-    // link.click();
   };
 
   return (
