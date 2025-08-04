@@ -22,7 +22,7 @@ export const footerDetails: {
       //     url: "#testimonials"
       // }
     ],
-    email: 'restockapp2025@kulvix.com',
+    email: 'restockhelp@kulvix.com',
     telephone: '08100201257',
     socials: {
       facebook: 'https://web.facebook.com/profile.php?id=61578712282311',
