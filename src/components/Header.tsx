@@ -21,40 +21,45 @@ const Header: React.FC = () => {
     return (
       <header className="bg-white fixed top-0 left-0 right-0 z-50 mx-auto w-full">
         <Container className="!px-0">
-            <nav className="shadow-md md:shadow-none bg-white  mx-auto flex justify-between items-center py-2 px-5 md:py-10">
-                {/* Logo */}
-                <Link href="/" className="flex items-center gap-2">
-                  <Image
-                    src={"/images/logo.png"}
-                    width={40}
-                    height={40}
-                    quality={100}
-                    sizes="(max-width: 768px) 100vw, 384px"
-                    priority={true}
-                    unoptimized={true}
-                    alt="Logo"
-                    className='relative mx-auto z-10'
-                  />
-                    {/* <FaFingerprint className="text-foreground min-w-fit w-7 h-7" /> */}
-                    <span className="manrope text-xl font-semibold text-foreground cursor-pointer">
-                        {siteDetails.siteName}
-                    </span>
-                </Link>
+            <nav className="md:shadow-none bg-white mx-auto flex justify-between items-center py-5 px-5 md:py-10">
+              {/* Logo */}
+              <Link href="/" className="flex items-center gap-2 cursor-pointer">
+                <Image
+                  src={"/images/logo.png"}
+                  width={40}
+                  height={40}
+                  quality={100}
+                  sizes="(max-width: 768px) 100vw, 384px"
+                  priority={true}
+                  unoptimized={true}
+                  alt="Logo"
+                  className='relative mx-auto z-10'
+                />
+                <div className="flex flex-col">
+                  <span className="manrope text-xl font-semibold text-foreground">
+                    {siteDetails.siteName}
+                  </span>
+                  <span className="manrope text-xs font-semibold text-primary">
+                    {siteDetails.metadata.slogan}
+                  </span>
+                </div>
+
+              </Link>
 
                 {/* Desktop Menu */}
                 <ul className="hidden md:flex space-x-6">
-                    {menuItems.map(item => (
-                        <li key={item.text}>
-                            <Link href={item.url} className="text-foreground hover:text-foreground-accent transition-colors">
-                                {item.text}
-                            </Link>
-                        </li>
-                    ))}
-                    <li>
-                        <Link href="#cta" className="text-black bg-primary hover:bg-primary-accent px-8 py-3 rounded-full transition-colors">
-                            Download
-                        </Link>
+                  {menuItems.map(item => (
+                    <li key={item.text}>
+                      <Link href={item.url} className="text-foreground hover:text-foreground-accent transition-colors">
+                        {item.text}
+                      </Link>
                     </li>
+                  ))}
+                  <li>
+                    <Link href="#cta" className="text-black bg-primary hover:bg-primary-accent px-8 py-3 rounded-full transition-colors">
+                      Download
+                    </Link>
+                  </li>
                 </ul>
 
                 {/* Mobile Menu Button */}
