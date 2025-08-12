@@ -7,10 +7,21 @@ import { ctaDetails } from '@/data/cta';
 const InstallNowButton = ({ dark }: { dark?: boolean }) => {
   const [downloadClicked, setDownloadClicked] = useState(false);
 
+  // const handleInstallClick = () => {
+  //   if (typeof window !== 'undefined' && window.gtag) {
+  //     window.gtag('event', 'app_install', {
+  //       event_category: 'button',
+  //     });
+  //   }
+  //   setDownloadClicked(true);
+  // };
+
   const handleInstallClick = () => {
     if (typeof window !== 'undefined' && window.gtag) {
-      window.gtag('event', 'app_install', {
-        event_category: 'button',
+      window.gtag('event', 'button_click', {
+        event_category: 'engagement',
+        event_label: 'Install Button',
+        click_type: 'app_install' // This is the key parameter
       });
     }
     setDownloadClicked(true);
